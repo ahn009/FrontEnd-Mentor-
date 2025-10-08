@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&display=swap" rel="stylesheet">
+  
+  <title>Frontend Mentor | Recipe page</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+<style>
+*{
+    margin: 0;
+    padding: 0;
+    overflow-x:hidden ;
+    box-sizing: border-box;
+}
+body{
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: sans-serif;
+    padding: 20px;
+    background-color: #ede0d5;
+}
+.wrapper{
+      background: #ffffff;
+      padding: 20px;
+      border-radius: 20px;
+      max-width: 100%;
+      width: 52%;
+      display: block;
+      margin: 0 auto;
+}
+.image img{   
+      width: 100%;
+      height: fit-content;
+      resize: both;
+      border-radius: 12px;
+
+}
+.Heading h1{
+    font-family: 'Young Serif' ;
+    color: #302D2C;
+}
+.Heading p{
+    padding-top: 25px;
+    color: #5F574E;
+}
+.prep{
+    background-color: #FFF5FA;
+    padding-top: 20px;
+    border-radius: 8px ;
+    margin-top: 20PX;
+    }
+.prep h3 {
+    color: #7B284F;
+    margin-left: 20px;
+    
+}
+ul {
+  padding-left: 1.5rem;
+  margin-right: 15px;
+  margin-bottom: 1rem;
+  list-style-position: inside;
+}
+ ul ,li{
+    margin: 6px 0;
+    margin-right: 15px;
+    color: #5F574E;
+}
+
+h2{
+    color: #854632;
+}
+ol{
+    padding-left: 1.5rem;
+    margin-right: 15px;
+    margin-bottom: 1rem;
+    list-style-position: inside;
+    
+}
+ol li{
+    margin: 6px 0;
+    margin-right: 2px;
+    color: #5F574E;
+}
+
+ol ::marker{
+    color: #854632;
+    font-weight: bold;
+}
+
+.nutrition p{
+    color: #5F574E;
+}
+.table{
+    margin-top: 1rem;
+}
+table{
+    width: 100%;
+    border-collapse: collapse;
+    font-family:sans-serif ;
+    font-size: 1rem;
+    color: #5f574e;
+}
+td{
+    padding: 12px 0;
+    border-bottom: 1px solid #e4ded8;
+}
+tr :last-child td{
+    border-bottom: none;
+}
+td :first-child {
+    padding-left: 20px;
+}
+td :last-child {
+    text-align: left;
+    color: #854632;
+    font-weight: 1000px;
+    padding-right: 20px;
+}
+td p{
+    margin: 0;
+}
+
+
+
+</style>
+ 
+</head>
+<body>
+   <div class="wrapper">
+  <header>
+    <div class="header">
+    <div class="image">
+      <img src="image-omelette.jpeg" alt="image-omelette">
+    </div>
+    <div class="Heading">
+      <h1>
+        Simple Omelette Receipe
+      </h1>
+      <div class="paragraph">
+        <p>
+           An easy and quick dish, perfect for any meal. This classic omelette combines beaten eggs cooked to perfection, optionally filled with your choice of cheese, vegetables, or meats.
+
+        </p>
+      </div>
+    </div>
+    </div>
+    <div class="prep">
+      <h3>
+        Preperaion time 
+      </h3>
+      <ul>
+        <li><b>Total</b>: Approximately 10minutes</li>
+        <li><b>Preperation</b>: 5 minutes</li>
+        <li><b>Cooking</b>: 5 minutes</li>
+      </ul>
+    </div>
+  </header>
+  <main>
+        <div class="ingredients">
+          <h2>Ingredients</h2>
+          <div class="list">
+            <ul>
+              <li>2-3 large eggs</li>
+              <li>Salt, to taste</li>
+              <li>Pepper, to taste</li>
+              <li>1 tablespoon of butter and oil</li>
+              <li>Optional fillings: cheese,diced vegetables,cooked meats,herbs</li>
+            </ul>
+          </div>
+          <hr>
+          <div class="Instructions">
+            <h2>
+              Instructions
+            </h2>
+            <ol>
+              <li> 
+                <b>Beat the eggs</b>: In a bowl, beat the eggs with a pinch of salt and pepper until they are well mixed. You can add a tablespoon of water or milk for a fluffier texture.
+              </li>
+              <li>
+                <b>Heat the pan</b>: Place a non-stick frying pan over medium heat and add butter or oil.</li>
+              <li>
+               <b>Cook the omelette</b>: Once the butter is melted and bubbling, pour in the eggs. Tilt the pan to ensure the eggs evenly coat the surface.
+              </li>
+              <li> 
+                <b>Add fillings (optional)</b>:When the eggs begin to set at the edges but are still slighty runny in the middle,sprinkle yoyr chosen filings over one half of the omelette.
+              </li>
+              <li><b>Fold and serve</b>: As the omelette continues to cook, carefully lift one edge and fold it over the filings.Let it cook for another minute, then slide it onto a plate.</li>
+              <li><b>Enjoy</b>: Serve hot, with additional salt and pepper if needed.</li>
+              
+            </ol>
+          </div>
+        </div>
+        <div class="nutrition">
+          <h2>
+            Nutrition
+          </h2>
+          <p>The table below shoes the nutritional values per serving without the additional fillings.</p>
+          <div class="Table">
+            <table>
+              <tr>
+                <td>
+                  Calories
+              
+                </td>
+                <td>
+                  <p>277kcal</p>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                 Carbs 
+                </td>
+                <td>
+                 <p> 0g</p>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  Protein
+                </td>
+                <td>
+                  <p>20g</p>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  Fat
+                </td>
+                <td>
+                 <p> 22g</p>
+                </td>
+              </tr>
+            </table>
+          </div>
+        </div>
+  </main>
+  
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+    Coded by <a href="#">Muhammad Ahsan</a>.
+  </div>
+  </div>
+</body>
+</html>
+
+
+
+
+
+
+
+
